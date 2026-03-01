@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset=" UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="asset/css/VeilleStyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>base de donnée</title>
+</head>
+
+<body>
+
+    <header class="header" id="acceuil">
+        <div></div>
+        <nav class="navbar">
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#"><i class="fa-brands fa-python"></i> Python</a>
+                <a href="#"><i class="fa-brands fa-html5"></i> Html</a>
+                <a href="#"><i class="fa-brands fa-js"></i> JavaScript</a>
+                <a href="#"><i class="fa-brands fa-react"></i> React</a>
+                <a href="#"><i class="fa-brands fa-css3"></i> Css</a>
+                <a href="#"><i class="fa-brands fa-angular"></i> Agularn</a>
+                <a href="#"><i class="fa-brands fa-php"></i> Php </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <!----------------PAGE D'ACCEUIL---------------->
+
+
+
+    <section class="Acceuil" id="home">
+        <div class="contenu-acceuil">
+            <h1>Veille sur les </h1>
+            <h2>Bases de données</h2>
+
+    </section>
+    <main>
+
+
+        <section>
+            <h2 id="electricite">Base de données</h2>
+            <img src="asset/images/base.jpg" alt="image des technologies web">
+            <h3>Definition </h3>
+
+            <p>
+                Une base de données est un système qui permet de stocker, organiser et retrouver des informations de
+                manière structurée.
+            </p>
+
+
+            <h3>Pourquoi utiliser les Bases de données</h3>
+
+            <p>On utilise les bases de données pour organiser, sécuriser et gérer efficacement les informations, surtout
+                quand il y en a beaucoup.</p>
+
+            <h4>1. Stocker beaucoup d’informations</h4>
+            <p>Une base de données peut contenir des milliers, voire des millions d’enregistrements sans se perdre.</p>
+
+            <h4>2. Rechercher rapidement</h4>
+            <p>Elle permet de trouver une information en quelques millisecondes au lieu de parcourir un fichier ligne
+                par ligne.</p>
+
+            <h4>3. Sécuriser les données</h4>
+            <ul>
+                <li>Limiter l’accès avec des mots de passe</li>
+                <li>Protéger les informations sensibles</li>
+                <li>Faire des sauvegardes</li>
+            </ul>
+
+            <h4>4. Éviter les erreurs et les doublons</h4>
+            <p>Les bases de données organisent les informations correctement et évitent les répétitions inutiles.</p>
+
+            <h4>5. Permettre le travail en équipe</h4>
+            <p>Plusieurs personnes peuvent utiliser les mêmes données en même temps sans conflit.</p>
+
+            <h3>Qui utilise des bases de données aujourd’hui ?</h3>
+
+            <h4>1. Entreprises</h4>
+            <p>Presque toutes les entreprises utilisent des bases de données pour :</p>
+            <ul>
+                <li>Gérer les clients</li>
+                <li>Suivre les ventes</li>
+                <li>Stocker les factures</li>
+            </ul>
+            <p>Exemples : Amazon, Google, Facebook</p>
+
+            <h4>2. Applications et sites web</h4>
+            <p>Les applications stockent des informations comme :</p>
+            <ul>
+                <li>Profils utilisateurs</li>
+                <li>Messages</li>
+                <li>Préférences</li>
+            </ul>
+            <p>Exemples : Instagram, TikTok, WhatsApp</p>
+
+            <h4>3. Hôpitaux et centres de santé</h4>
+            <ul>
+                <li>Dossiers patients</li>
+                <li>Rendez-vous</li>
+                <li>Traitements</li>
+            </ul>
+
+            <h4>4. Écoles et universités</h4>
+            <ul>
+                <li>Listes d’élèves</li>
+                <li>Notes</li>
+                <li>Emplois du temps</li>
+            </ul>
+
+            <h4>5. Banques</h4>
+            <ul>
+                <li>Comptes clients</li>
+                <li>Historiques de transactions</li>
+                <li>Virements</li>
+            </ul>
+
+            <h4>6. Services publics</h4>
+            <ul>
+                <li>État civil</li>
+                <li>Impôts</li>
+                <li>Permis de conduire</li>
+            </ul>
+
+            <h4>7. Jeux et plateformes en ligne</h4>
+            <ul>
+                <li>Profils joueurs</li>
+                <li>Scores</li>
+                <li>Achats intégrés</li>
+            </ul>
+
+            <h3>Les types de bases de données</h3>
+
+            <h4>1. Bases de données relationnelles (SQL)</h4>
+            <p>Les données sont organisées en tableaux (lignes et colonnes) et peuvent être liées entre elles.</p>
+            <ul>
+                <li>Structure fixe et organisée</li>
+                <li>Utilise le langage SQL</li>
+                <li>Très fiable pour les transactions</li>
+            </ul>
+            <p>Exemples : MySQL, PostgreSQL, Oracle Database</p>
+
+            <h4>2. Bases de données non relationnelles (NoSQL)</h4>
+            <p>Les données sont stockées de manière plus flexible (documents, clé-valeur, graphes, etc.).</p>
+            <ul>
+                <li>Structure flexible</li>
+                <li>Adaptée aux grandes applications web</li>
+                <li>Bonne performance à grande échelle</li>
+            </ul>
+            <p>Exemples : MongoDB, Cassandra, Redis</p>
+            <h3>Comment choisir entre une base SQL et NoSQL ?</h3>
+
+            <h4>1. Choisir une base relationnelle (SQL)</h4>
+            <p>Utilisez SQL si :</p>
+            <ul>
+                <li>Les données sont bien structurées (tableaux clairs : clients, produits, commandes)</li>
+                <li>Vous avez besoin de relations fortes entre les données</li>
+                <li>Vous voulez beaucoup de sécurité et cohérence (ex: banque, gestion scolaire)</li>
+                <li>Les transactions doivent être très fiables</li>
+            </ul>
+            <p>Exemples : MySQL, PostgreSQL</p>
+
+            <h4>2. Choisir une base non relationnelle (NoSQL)</h4>
+            <p>Utilisez NoSQL si :</p>
+            <ul>
+                <li>Les données changent souvent de structure</li>
+                <li>Vous gérez beaucoup d’utilisateurs en même temps</li>
+                <li>Vous développez une application web moderne</li>
+                <li>Vous voulez de la rapidité et flexibilité</li>
+            </ul>
+            <p>Exemples : MongoDB, Redis</p>
+
+            <h3>Comparatif des logiciels de gestion de bases de données</h3>
+
+            <table>
+                <tr>
+                    <th>Logiciel</th>
+                    <th>Type</th>
+                    <th>Points forts</th>
+                    <th>Points faibles</th>
+                    <th>Usage recommandé</th>
+                </tr>
+                <tr>
+                    <td>MySQL</td>
+                    <td>Relationnelle (SQL)</td>
+                    <td>Facile à utiliser, rapide pour lectures simples, très répandu</td>
+                    <td>Moins riche en fonctionnalités avancées, cohérence moins stricte pour transactions complexes
+                    </td>
+                    <td>Sites web, blogs, petites et moyennes applications</td>
+                </tr>
+                <tr>
+                    <td>PostgreSQL</td>
+                    <td>Relationnelle (SQL)</td>
+                    <td>Fonctionnalités avancées, très fiable pour transactions complexes, support JSON</td>
+                    <td>Installation et administration plus complexes, performances légèrement inférieures pour lectures
+                        simples</td>
+                    <td>Applications complexes, analyse de données, projets nécessitant robustesse</td>
+                </tr>
+                <tr>
+                    <td>Oracle Database</td>
+                    <td>Relationnelle (SQL)</td>
+                    <td>Très robuste, transactions critiques sécurisées, utilisé par les grandes entreprises</td>
+                    <td>Très complexe à configurer, coûteux</td>
+                    <td>Grandes entreprises, ERP, banques, systèmes critiques</td>
+                </tr>
+                <tr>
+                    <td>MongoDB</td>
+                    <td>Non relationnelle (NoSQL, documents)</td>
+                    <td>Flexible, évolutif, adapté aux applications web modernes, support JSON natif</td>
+                    <td>Moins strict sur cohérence et relations complexes</td>
+                    <td>Applications web et mobiles, stockage de documents, big data</td>
+                </tr>
+                <tr>
+                    <td>Redis</td>
+                    <td>Non relationnelle (NoSQL, clé-valeur, en mémoire)</td>
+                    <td>Très rapide, idéal pour cache, sessions et données temporaires</td>
+                    <td>Ne conserve pas toujours les données sur le long terme, pas idéal pour stockage relationnel
+                        complexe</td>
+                    <td>Cache, sessions utilisateurs, jeux en ligne, données en temps réel</td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+
+    <!----------------FOOTER---------------->
+    <footer class="footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Mon Site</h3>
+                <p>API</p>
+            </div>
+
+
+            <div class="footer-section">
+                <div class="footer-links">
+                    <h3>Liens</h3>
+                    <a href="#"><i class="fa-brands fa-python"></i> Python</a>
+                    <a href="#"><i class="fa-brands fa-html5"></i> Html</a>
+                    <a href="#"><i class="fa-brands fa-js"></i> JavaScript</a>
+                    <a href="#"><i class="fa-brands fa-react"></i> React</a>
+                    <a href="#"><i class="fa-brands fa-css3"></i> Css</a>
+                    <a href="#"><i class="fa-brands fa-angular"></i> Agularn</a>
+                    <a href="#"><i class="fa-brands fa-php"></i> Php </a>
+
+
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contacts</h3>
+                <p>
+                    <i class="fa-solid fa-envelope"></i> Email :
+                    <a href="mailto:edgaryao2@gmail.com">edgaryao2@gmail.com</a>
+                </p>
+                <p>
+                    <i class="fa-solid fa-phone"></i> Tél :
+                    <a href="tel:+2250500028163">+2250500028163</a>
+                </p>
+                <p>
+                    <i class="fa-brands fa-github"></i></i> Git hub :
+                    <a href="https://github.com/edgaryao" target="_blank">
+                        https://github.com/edgaryao </a>
+                </p>
+
+            </div>
+
+            <div class="fleche">
+                <a href="#home" title="revenir en haut de la page"><i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 veille1 — Tous droits réservés
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
